@@ -16,6 +16,10 @@ agents on my own machines.
 > **Stack mission:** Pioneering AI-driven Offensive Security, pushing cyber
 > boundaries with custom tools and relentless innovation.
 
+*Note: this account went dark for a stretch while the stack was built and run
+offline on local hardware. Everything below is what got built in the dark —
+the stack itself never stopped running.*
+
 ## AegisPilot — the full stack
 
 A sovereign AI swarm: an agent fleet, a deterministic model-routing engine, and
